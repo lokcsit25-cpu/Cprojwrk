@@ -9,12 +9,17 @@
       "stopAtEntry": false,
       "externalConsole": true,
 <<<<<<< HEAD
+<<<<<<< HEAD
       "cwd": ".",
       "program": "build/Debug/outDebug",
 =======
       "cwd": "c:/Users/Acer/OneDrive/Desktop/Project Of C",
       "program": "c:/Users/Acer/OneDrive/Desktop/Project Of C/build/Debug/outDebug",
 >>>>>>> b377785bd07010ccbecd7a0ed9234fd123fd09ee
+=======
+      "cwd": "c:/Users/L E N O V O/OneDrive/Desktop/project work of C/.vscode/project1.c",
+      "program": "c:/Users/L E N O V O/OneDrive/Desktop/project work of C/.vscode/project1.c/build/Debug/outDebug",
+>>>>>>> 4498bd761c56caffebc798b0580d9be9cc3eb9b9
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
